@@ -3,5 +3,8 @@ package main
 import "fmt"
 
 func main (){
-fmt.printin("hello Bangladesh")
+fmt.Println("hello Bangladesh")
+
+fmt.Println("github local to remote")
+
 }
